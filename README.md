@@ -1,6 +1,6 @@
 # Guia de Interfaces Financeiras
 
-Guia metodológico, em formato de website, para o desenvolvimento de interfaces financeiras acessíveis ao público idoso e resistentes à engenharia social.
+Guia web para o desenvolvimento de interfaces financeiras acessíveis ao público idoso e resistentes à engenharia social.
 
 Trabalho de Conclusão de Curso — Bacharelado em Sistemas de Informação, IFSULDEMINAS Campus Machado, 2026.
 Autores: Leonardo Brandão e Endrio Emanuel Ferreira Soares. Orientação: Prof.ª Dr.ª Daniela Augusta Guimarães Dias.
